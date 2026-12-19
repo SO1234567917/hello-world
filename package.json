@@ -1,0 +1,14 @@
+{
+  "name": "verified-research-ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A local prototype for evidence-linked research and knowledge correction",
+  "scripts": {
+    "demo": "node src/cli.js demo",
+    "test": "node --test",
+    "eval": "node src/evaluate.js"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
