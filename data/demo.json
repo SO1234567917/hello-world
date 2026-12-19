@@ -1,0 +1,6 @@
+[
+  {"id":"euclidean","text":"欧氏平面中的三角形内角和为 180 度。","source":"示例依据：欧氏几何，平行公设与三角形内角和定理","status":"reviewed","dependsOn":[]},
+  {"id":"equilateral","text":"欧氏平面中的等边三角形三个内角各为 60 度。","source":"示例推导：等边三角形三角相等，结合内角和定理","status":"reviewed","dependsOn":["euclidean"]},
+  {"id":"right","text":"欧氏平面中的直角三角形另外两个内角之和为 90 度。","source":"示例推导：180 度减去直角 90 度","status":"reviewed","dependsOn":["euclidean"]},
+  {"id":"unreviewed","text":"这是一条尚未核查的示例结论。","source":"演示用占位资料","status":"pending","dependsOn":[]}
+]

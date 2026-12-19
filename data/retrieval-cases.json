@@ -1,0 +1,5 @@
+[
+  {"query":"等边三角形三个内角","expected":"equilateral"},
+  {"query":"直角三角形另外两个内角","expected":"right"},
+  {"query":"三角形内角和为180度","expected":"euclidean"}
+]
